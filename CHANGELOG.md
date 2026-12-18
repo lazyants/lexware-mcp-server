@@ -10,6 +10,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [5.5.2] — 2026-12-18
+
+The server's own code is unchanged since 5.5.1.
+
+### Security
+
+- Update the locked `minimatch` 11.0.9 → 11.0.18 (GHSA-3924-r96c-gp9w, low). It is a development
+  dependency of the linter and is not installed with this package (#173).
+
+### Changed
+
+- Update the locked `@napi-rs/keyring`, the optional package that reads the API token from the OS
+  keyring, to 2.1.3. `package.json` ranges unchanged (#175).
+
+### Maintenance
+
+- Bump development tooling: `eslint` 10.17.0 and `typescript-eslint` 8.76.0 (#175).
+
 ## [5.5.1] — 2026-12-18
 
 The server's own code is unchanged since 5.5.0.
@@ -739,6 +757,7 @@ No code or dependency changes: 5.3.2 ships the 5.3.1 changes below unchanged.
 - GitHub Actions test workflow.
 - MCP Registry publishing via `mcp-publisher` GitHub OIDC.
 
+[5.5.2]: https://github.com/lazyants/lexware-mcp-server/releases/tag/v5.5.2
 [5.5.1]: https://github.com/lazyants/lexware-mcp-server/releases/tag/v5.5.1
 [5.5.0]: https://github.com/lazyants/lexware-mcp-server/releases/tag/v5.5.0
 [5.4.1]: https://github.com/lazyants/lexware-mcp-server/releases/tag/v5.4.1
