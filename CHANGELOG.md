@@ -10,6 +10,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [5.5.1] — 2026-12-18
+
+The server's own code is unchanged since 5.5.0.
+
+### Security
+
+- Update the locked `vite` 8.3.4 → 8.4.4 (GHSA-p4f5-76q4-ffq7, critical). It is a
+  development dependency used only to run the tests and is not installed with this package. The
+  flaw needs a Vite development server exposed to the network with `--host` (#174).
+- Update the locked `cross-spawn` 7.0.6 → 7.1.2 (GHSA-ghv9-86vm-4v8m, GHSA-m6qr-m48x-3xhh,
+  GHSA-w3gc-668g-rf8f) (#169).
+
+### Changed
+
+- Update the locked `axios` to 1.22.0. `package.json` ranges unchanged (#166, #171).
+
+### Maintenance
+
+- Bump development tooling: `eslint` 10.16.0, `globals` 17.15.0, `typescript-eslint` 8.74.0,
+  and the `actions/setup-node` workflow action to 7.2.0 (#166, #167, #168, #170, #171).
+
 ## [5.5.0] — 2026-11-13
 
 ### Added
@@ -718,6 +739,7 @@ No code or dependency changes: 5.3.2 ships the 5.3.1 changes below unchanged.
 - GitHub Actions test workflow.
 - MCP Registry publishing via `mcp-publisher` GitHub OIDC.
 
+[5.5.1]: https://github.com/lazyants/lexware-mcp-server/releases/tag/v5.5.1
 [5.5.0]: https://github.com/lazyants/lexware-mcp-server/releases/tag/v5.5.0
 [5.4.1]: https://github.com/lazyants/lexware-mcp-server/releases/tag/v5.4.1
 [5.4.0]: https://github.com/lazyants/lexware-mcp-server/releases/tag/v5.4.0
